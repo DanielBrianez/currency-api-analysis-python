@@ -1,0 +1,156 @@
+````md
+# 💱 Currency API Analysis with Python
+
+Real-time currency exchange analysis project developed with Python, Pandas and Matplotlib using data consumption from a public financial API.
+
+This project simulates a real-world data pipeline, including:
+
+- Real-time API consumption
+- JSON normalization and transformation
+- Data cleaning and type conversion
+- Currency filtering and preprocessing
+- Automated chart generation
+- Financial data visualization
+
+---
+
+# 🚀 Technologies Used
+
+- Python
+- Pandas
+- Matplotlib
+- Requests
+- JSON
+- REST API
+
+---
+
+# 📂 Project Structure
+
+```bash
+currency-api-analysis/
+│
+├── graficos/
+│   └── cotacao_moedas_sem_btc.png
+│
+├── currency_api_analysis.py
+├── README.md
+└── LICENSE
+````
+
+---
+
+# 📊 Features
+
+## ✔ Real-Time API Consumption
+
+Consumes live exchange rate data from the AwesomeAPI financial endpoint.
+
+## ✔ JSON Normalization
+
+Transforms nested JSON structures into tabular DataFrames.
+
+## ✔ Data Cleaning
+
+* Converts string values into numeric types
+* Handles invalid values using `errors="coerce"`
+
+## ✔ Financial Data Filtering
+
+Filters currencies to improve visualization readability.
+
+## ✔ Automated Visualization
+
+Generates automated exchange rate charts using Matplotlib.
+
+## ✔ PNG Export
+
+Automatically exports charts as high-quality PNG images.
+
+---
+
+# 📈 Analyses Performed
+
+### Currency Exchange Comparison
+
+Compares the current value of currencies against BRL.
+
+### JSON Data Transformation
+
+Converts nested API responses into structured tabular data.
+
+### Data Type Conversion
+
+Transforms financial values into numeric types for analysis.
+
+### Visualization Scaling
+
+Applies filtering strategies to avoid chart distortion caused by large-scale values such as Bitcoin.
+
+---
+
+# 📤 Generated Files
+
+The project automatically generates:
+
+```bash
+graficos/cotacao_moedas_sem_btc.png
+```
+
+Containing:
+
+* Currency comparison charts
+* Financial data visualization
+* Automated graphical reports
+
+---
+
+# 🧠 Skills Demonstrated
+
+* API Consumption
+* JSON Normalization
+* Data Transformation
+* Data Cleaning
+* Exploratory Data Analysis (EDA)
+* Financial Data Analysis
+* Data Visualization
+* Automated Reporting
+* Pipeline Organization
+
+---
+
+# ▶️ How to Run
+
+## Install dependencies
+
+```bash
+pip install pandas matplotlib requests
+```
+
+## Run the project
+
+```bash
+py currency_api_analysis.py
+```
+
+---
+
+# 📌 Future Improvements
+
+* SQLite integration
+* Historical exchange tracking
+* Automated scheduled updates
+* Advanced financial dashboards
+* Power BI integration
+* Multiple API integrations
+
+---
+
+# 👨‍💻 Author
+
+Daniel Nascimento
+
+[LinkedIn](https://www.linkedin.com/in/daniel-nascimento-2729941a8/)
+
+```
+```
