@@ -1,16 +1,18 @@
 ````md
-# 💱 Currency API Analysis with Python
+# 💱 Real-Time Currency Analytics Pipeline with Python
 
-Real-time currency exchange analysis project developed with Python, Pandas and Matplotlib using data consumption from a public financial API.
+End-to-end financial data analysis pipeline developed with Python, Pandas, SQLite and Matplotlib using real-time exchange rate data from a public REST API.
 
-This project simulates a real-world data pipeline, including:
+This project simulates a real-world financial analytics workflow, including:
 
 - Real-time API consumption
 - JSON normalization and transformation
-- Data cleaning and type conversion
-- Currency filtering and preprocessing
-- Automated chart generation
-- Financial data visualization
+- Data cleaning and preprocessing
+- SQLite database integration
+- Historical exchange rate storage
+- Financial analytics and ranking
+- Automated insight generation
+- Data visualization and reporting
 
 ---
 
@@ -19,6 +21,7 @@ This project simulates a real-world data pipeline, including:
 - Python
 - Pandas
 - Matplotlib
+- SQLite
 - Requests
 - JSON
 - REST API
@@ -31,12 +34,16 @@ This project simulates a real-world data pipeline, including:
 currency-api-analysis/
 │
 ├── graficos/
-│   └── cotacao_moedas_sem_btc.png
+│   ├── cotacao_moedas_sem_btc.png
+│   ├── variacao_moedas.png
+│   └── historico_dolar.png
 │
 ├── currency_api_analysis.py
+├── currency_quotes.db
+├── relatorio_cotacoes.txt
 ├── README.md
 └── LICENSE
-````
+```
 
 ---
 
@@ -48,24 +55,40 @@ Consumes live exchange rate data from the AwesomeAPI financial endpoint.
 
 ## ✔ JSON Normalization
 
-Transforms nested JSON structures into tabular DataFrames.
+Transforms nested JSON responses into structured Pandas DataFrames.
 
-## ✔ Data Cleaning
+## ✔ Data Cleaning and Type Conversion
 
-* Converts string values into numeric types
-* Handles invalid values using `errors="coerce"`
+- Converts financial values into numeric types
+- Handles invalid values using `errors="coerce"`
+- Converts date fields into datetime format
 
-## ✔ Financial Data Filtering
+## ✔ SQLite Database Integration
 
-Filters currencies to improve visualization readability.
+Stores exchange rate history locally using SQLite.
+
+## ✔ Historical Data Tracking
+
+Maintains historical exchange rate records for future analysis.
+
+## ✔ Financial Analytics
+
+Performs ranking and comparison between currencies based on percentage variation.
+
+## ✔ Automated Insight Generation
+
+Automatically identifies:
+
+- Highest appreciation
+- Biggest decline
 
 ## ✔ Automated Visualization
 
-Generates automated exchange rate charts using Matplotlib.
+Generates financial charts using Matplotlib.
 
-## ✔ PNG Export
+## ✔ Automated Report Export
 
-Automatically exports charts as high-quality PNG images.
+Exports analytical summaries into `.txt` files.
 
 ---
 
@@ -73,19 +96,23 @@ Automatically exports charts as high-quality PNG images.
 
 ### Currency Exchange Comparison
 
-Compares the current value of currencies against BRL.
+Compares current exchange rates against BRL.
 
-### JSON Data Transformation
+### Percentage Variation Analysis
 
-Converts nested API responses into structured tabular data.
+Ranks currencies based on market variation percentage.
 
-### Data Type Conversion
+### Historical Exchange Rate Tracking
 
-Transforms financial values into numeric types for analysis.
+Tracks USD exchange rate evolution over time.
+
+### Financial Data Transformation
+
+Transforms raw API responses into analysis-ready structures.
 
 ### Visualization Scaling
 
-Applies filtering strategies to avoid chart distortion caused by large-scale values such as Bitcoin.
+Applies filtering strategies to avoid chart distortion caused by high-scale assets such as Bitcoin.
 
 ---
 
@@ -95,27 +122,36 @@ The project automatically generates:
 
 ```bash
 graficos/cotacao_moedas_sem_btc.png
+graficos/variacao_moedas.png
+graficos/historico_dolar.png
+currency_quotes.db
+relatorio_cotacoes.txt
 ```
 
 Containing:
 
-* Currency comparison charts
-* Financial data visualization
-* Automated graphical reports
+- Financial comparison charts
+- Currency variation analysis
+- Historical exchange tracking
+- SQLite historical database
+- Automated analytical reports
 
 ---
 
 # 🧠 Skills Demonstrated
 
-* API Consumption
-* JSON Normalization
-* Data Transformation
-* Data Cleaning
-* Exploratory Data Analysis (EDA)
-* Financial Data Analysis
-* Data Visualization
-* Automated Reporting
-* Pipeline Organization
+- API Consumption
+- JSON Normalization
+- Data Transformation
+- Data Cleaning
+- Financial Data Analysis
+- Exploratory Data Analysis (EDA)
+- SQLite Integration
+- Historical Data Tracking
+- Automated Reporting
+- Data Visualization
+- Pipeline Organization
+- Financial Analytics
 
 ---
 
@@ -137,12 +173,13 @@ py currency_api_analysis.py
 
 # 📌 Future Improvements
 
-* SQLite integration
-* Historical exchange tracking
-* Automated scheduled updates
-* Advanced financial dashboards
-* Power BI integration
-* Multiple API integrations
+- Automated scheduled execution
+- Multiple currency APIs integration
+- Interactive dashboards
+- Power BI integration
+- Advanced SQL analytics
+- Real-time monitoring dashboards
+- Email alert automation
 
 ---
 
@@ -151,6 +188,4 @@ py currency_api_analysis.py
 Daniel Nascimento
 
 [LinkedIn](https://www.linkedin.com/in/daniel-nascimento-2729941a8/)
-
-```
-```
+````
